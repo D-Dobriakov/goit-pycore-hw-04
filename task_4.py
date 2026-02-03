@@ -50,7 +50,7 @@ def show_all_contacts(contacts: dict[str, str]) -> str:
 
 def main() -> None:
     contacts: dict[str, str] = {}
-    print("Welcome to the Contact Manager!")
+    print("Welcome to the assistance bot!")
 
     while True:
         user_input = input("Enter command: ")
